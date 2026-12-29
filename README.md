@@ -1,11 +1,11 @@
-# @tenjo-t/rehype-mermaid
+# @tenjot/rehype-mermaid
 
 Mermaid のコードブロックをインライン SVG に変換する [rehype](https://github.com/rehypejs/rehype) プラグインです。Mermaid v13 は DOM なしで描画できるため、Playwright もブラウザも要りません。
 
 ## インストール
 
 ```bash
-npm install @tenjo-t/rehype-mermaid mermaid
+npm install @tenjot/rehype-mermaid mermaid
 ```
 
 Node.js 20 以上と Mermaid 13 が必要です。
@@ -13,7 +13,7 @@ Node.js 20 以上と Mermaid 13 が必要です。
 ## 使い方
 
 ````js
-import rehypeMermaid from '@tenjo-t/rehype-mermaid'
+import rehypeMermaid from '@tenjot/rehype-mermaid'
 import rehypeStringify from 'rehype-stringify'
 import remarkParse from 'remark-parse'
 import remarkRehype from 'remark-rehype'
@@ -77,3 +77,7 @@ npm test
 npm run typecheck
 npm run build
 ```
+
+## ライセンス
+
+[MIT](LICENSE)

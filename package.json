@@ -1,6 +1,6 @@
 {
-  "name": "@tenjo-t/rehype-mermaid",
-  "version": "0.0.0",
+  "name": "@tenjot/rehype-mermaid",
+  "version": "0.1.0",
   "description": "A rehype plugin that renders Mermaid diagrams to inline SVG without a browser",
   "keywords": [
     "rehype",
@@ -9,6 +9,16 @@
     "mermaid",
     "svg"
   ],
+  "homepage": "https://github.com/tenjo-t/rehype-mermaid#readme",
+  "bugs": {
+    "url": "https://github.com/tenjo-t/rehype-mermaid/issues"
+  },
+  "license": "MIT",
+  "author": "tenjo-t",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tenjo-t/rehype-mermaid.git"
+  },
   "type": "module",
   "exports": {
     "types": "./dist/index.d.ts",
@@ -45,5 +55,8 @@
   },
   "peerDependencies": {
     "mermaid": "^13.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
